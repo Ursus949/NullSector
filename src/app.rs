@@ -262,7 +262,7 @@ impl eframe::App for BootCon {
                     }
                 });
 
-                egui::widgets::global_theme_preference_switch(ui);
+                egui::widgets::global_theme_preference_buttons(ui);
             });
         });
 
